@@ -1,0 +1,1 @@
+Nie używamy indeksu jako key, bo po dodaniu lub usunięciu elementu indeksy się zmieniają. React może wtedy pomylić elementy i ich stan.
